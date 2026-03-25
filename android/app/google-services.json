@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "2517871598",
+    "project_id": "btourisme-4195b",
+    "storage_bucket": "btourisme-4195b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:2517871598:android:72e1ef372f64c02466bcff",
+        "android_client_info": {
+          "package_name": "com.example.btourisme"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLs5A3UOTVqi1tdQI16L2vnNQ-74x-itg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
